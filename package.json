@@ -1,0 +1,18 @@
+{
+  "name": "telegram-userbot",
+  "version": "1.0.0",
+  "description": "Telegram UserBot with Web Interface",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "telegram": "^2.16.6",
+    "socket.io": "^4.6.1",
+    "cors": "^2.8.5",
+    "fs": "^0.0.1-security",
+    "path": "^0.12.7",
+    "axios": "^1.4.0"
+  }
+}
